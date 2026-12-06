@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ксюша — Персональная страница</title>
+  <!-- Строгий CSP для защиты от XSS и нежелательных внешних запросов -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self'; base-uri 'self'; form-action 'none';" />
+  <meta name="referrer" content="no-referrer" />
+  <style>
+    /* Палитра по умолчанию: Тёплый минимализм */
+    :root {
+      --bg-primary: #FAF7F2;
+      --bg-secondary: #EFE8DE;
+      --text-primary: #2D2926;
+      --text-secondary: #6B625B;
+      --accent: #C97B63;
+      --accent-hover: #B3654E;
+      --card-bg: #FFFFFF;
+      --border: #E5DDD3;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1.5rem;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      margin-bottom: 1.5rem;
+    }
+
+    .avatar-placeholder {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      background: var(--bg-secondary);
+      border: 2px solid var(--accent);
+      margin: 0 auto 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      max-width: 520px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 0.8rem 1.75rem;
+      border-radius: 999px;
+      font-weight: 600;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .cta-note {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+    }
+
+    .card h2 {
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+      color: var(--text-primary);
+    }
+
+    .card p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar-placeholder">К</div>
+      <h1>Привет, я Ксюша</h1>
+      <p class="subtitle">
+        Краткое описание: чем я занимаюсь, что люблю и чем могу быть полезна.
+      </p>
+      <div class="cta-group">
+        <!-- Позже замените href="#" на ссылку на вашу анкету или календарь -->
+        <a href="#" class="btn">Записаться на бесплатную консультацию</a>
+        <span class="cta-note">Бесплатно · 15–30 минут</span>
+      </div>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>О себе</h2>
+        <p>Пара предложений о характере, бэкграунде, ключевых интересах и подходе к работе или жизни.</p>
+      </div>
+      <div class="card">
+        <h2>Чем занимаюсь</h2>
+        <p>Основные направления, проекты, хобби или навыки, которые хочется подсветить на визитке.</p>
+      </div>
+      <div class="card" id="contacts">
+        <h2>Контакты</h2>
+        <p>Telegram: @username<br />Email: hello@example.com</p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Ксюша. Все права защищены.
+    </footer>
+  </div>
+</body>
+</html>
